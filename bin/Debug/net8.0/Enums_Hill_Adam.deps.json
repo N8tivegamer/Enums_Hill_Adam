@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Enums_Hill_Adam/1.0.0": {
+        "runtime": {
+          "Enums_Hill_Adam.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Enums_Hill_Adam/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
